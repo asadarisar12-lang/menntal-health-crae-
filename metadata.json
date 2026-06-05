@@ -1,0 +1,8 @@
+{
+  "name": "Serene Mind",
+  "description": "Minimalist mental health tracking, daily mood logging & guided meditation with Gemini image emotional analysis and admin panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
